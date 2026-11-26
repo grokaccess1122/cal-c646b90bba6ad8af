@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:slot-20261008-1200@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261008T120000
 DTEND;TZID=Europe/London:20261008T121500
 SUMMARY:✅ 🧊 Cooler clip #1 of triple (Cooler Files)
@@ -38,7 +38,7 @@ CATEGORIES:cooler_clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261008-1330@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261008T133000
 DTEND;TZID=Europe/London:20261008T134500
 SUMMARY:✅ 🧊 Cooler clip #2 of triple (Cooler Files)
@@ -48,7 +48,7 @@ CATEGORIES:cooler_clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261008-1500@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261008T150000
 DTEND;TZID=Europe/London:20261008T151500
 SUMMARY:✅ 🧊 Cooler clip #3 of triple (Cooler Files)
@@ -58,7 +58,7 @@ CATEGORIES:cooler_clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261008-1900@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261008T190000
 DTEND;TZID=Europe/London:20261008T191500
 SUMMARY:✅ 🎬 Air Ball: Baba ten-high triple barrel
@@ -68,7 +68,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261009-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261009T180000
 DTEND;TZID=Europe/London:20261009T181500
 SUMMARY:✅ 🤔 Would You Call? Ace-high vs river jam
@@ -78,7 +78,7 @@ CATEGORIES:would_you_call
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261009-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261009T213000
 DTEND;TZID=Europe/London:20261009T214500
 SUMMARY:✅ 🎬 Hero call: ATM ace-high vs Bingo jam
@@ -88,7 +88,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261010-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261010T180000
 DTEND;TZID=Europe/London:20261010T181500
 SUMMARY:✅ 🎬 House rules: betting line
@@ -98,7 +98,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261010-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261010T213000
 DTEND;TZID=Europe/London:20261010T214500
 SUMMARY:✅ 🎬 Air Ball: Katie king-high raise vs ace-high
@@ -108,7 +108,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261011-1515@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261011T151500
 DTEND;TZID=Europe/London:20261011T153000
 SUMMARY:📌 Pin action (on hold)
@@ -118,7 +118,7 @@ CATEGORIES:action
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261011-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261011T180000
 DTEND;TZID=Europe/London:20261011T181500
 SUMMARY:✅ 🎬 House rules: verbal fold full house
@@ -128,7 +128,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261011-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261011T213000
 DTEND;TZID=Europe/London:20261011T214500
 SUMMARY:✅ 🎬 Hero call: Baba queen-high vs Katie's $900
@@ -138,7 +138,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261012-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261012T180000
 DTEND;TZID=Europe/London:20261012T181500
 SUMMARY:✅ 🎬 House rules: verbal amount fifteen
@@ -148,7 +148,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261012-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261012T213000
 DTEND;TZID=Europe/London:20261012T214500
 SUMMARY:✅ 🎬 4% Club: Mr. J 4-3 cracks kings
@@ -158,7 +158,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261013-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261013T180000
 DTEND;TZID=Europe/London:20261013T181500
 SUMMARY:✅ 💬 Drama: The $2.7 million in fake chips a toilet gave away (Christian Lusardi\, Borgata 2014)
@@ -168,7 +168,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261013-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261013T213000
 DTEND;TZID=Europe/London:20261013T214500
 SUMMARY:✅ 💬 Would You Bet? Flopped full house 7-7 on 7-2-2
@@ -178,7 +178,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261014-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261014T180000
 DTEND;TZID=Europe/London:20261014T181500
 SUMMARY:✅ 💬 Drama: Black Friday: the day $390 million became a promise (Full Tilt\, April 15\, 2011)
@@ -188,7 +188,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261014-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261014T213000
 DTEND;TZID=Europe/London:20261014T214500
 SUMMARY:✅ 💬 Teach line: position (ace-jack button vs UTG)
@@ -198,7 +198,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261015-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261015T180000
 DTEND;TZID=Europe/London:20261015T181500
 SUMMARY:✅ 💬 Drama: Phil Ivey's £7.7 million that Britain's Supreme Court called cheating (edge sorting\, Crockfords & Borgata)
@@ -208,7 +208,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261015-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261015T213000
 DTEND;TZID=Europe/London:20261015T214500
 SUMMARY:✅ 🎬 T7 Wild Wednesday Jerry runner-runner (music)
@@ -218,7 +218,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261016-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261016T180000
 DTEND;TZID=Europe/London:20261016T181500
 SUMMARY:✅ 💬 Drama: UltimateBet 'God mode': the site where someone could see your cards (Russ Hamilton superuser scandal)
@@ -228,7 +228,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261016-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261016T213000
 DTEND;TZID=Europe/London:20261016T214500
 SUMMARY:✅ 🎬 T9 HCL KGao one-outer (music)
@@ -238,7 +238,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261017-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261017T180000
 DTEND;TZID=Europe/London:20261017T181500
 SUMMARY:✅ 💬 Drama: Stu Ungar: $1 million\, then $800 (the greatest player who couldn't keep a dollar)
@@ -248,7 +248,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261017-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261017T213000
 DTEND;TZID=Europe/London:20261017T214500
 SUMMARY:✅ 🎬 T10 HCL Global Danny three-way runner-runner (music)
@@ -258,7 +258,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261018-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261018T180000
 DTEND;TZID=Europe/London:20261018T181500
 SUMMARY:✅ 💬 Drama: The $86 bluff that started the poker boom (Chris Moneymaker vs Sam Farha\, 2003)
@@ -268,7 +268,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261018-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261018T213000
 DTEND;TZID=Europe/London:20261018T214500
 SUMMARY:✅ 🎬 T11 HCL Anastasia runner-runner boat (music)
@@ -278,7 +278,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261019-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261019T180000
 DTEND;TZID=Europe/London:20261019T181500
 SUMMARY:✅ 💬 Drama: Jamie Gold's $12 million and the voicemail that froze half of it (2006 WSOP)
@@ -288,7 +288,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261019-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261019T213000
 DTEND;TZID=Europe/London:20261019T214500
 SUMMARY:✅ 🎬 T12 WPT Prime Lodge two-outer (music)
@@ -298,7 +298,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261020-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261020T180000
 DTEND;TZID=Europe/London:20261020T181500
 SUMMARY:✅ 💬 Drama: Ali Imsirovic: Player of the Year to a $320\,000 seizure (partial confession)
@@ -308,7 +308,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261020-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261020T213000
 DTEND;TZID=Europe/London:20261020T214500
 SUMMARY:✅ 🤔 Would You Call? Tens vs check-raise + river jam
@@ -318,7 +318,7 @@ CATEGORIES:would_you_call
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261021-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261021T180000
 DTEND;TZID=Europe/London:20261021T181500
 SUMMARY:✅ 💬 Drama: Polk vs Negreanu: the grudge match that took 25\,000 hands to settle
@@ -328,7 +328,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261021-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261021T213000
 DTEND;TZID=Europe/London:20261021T214500
 SUMMARY:✅ 🎬 T6 Wild Wednesday one-outer (music)
@@ -338,7 +338,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261022-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261022T180000
 DTEND;TZID=Europe/London:20261022T181500
 SUMMARY:✅ 💬 Drama: Mike Postle (approved as written)
@@ -348,7 +348,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261022-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261022T213000
 DTEND;TZID=Europe/London:20261022T214500
 SUMMARY:✅ 💬 Would You Call?: ace high vs turn bet
@@ -358,7 +358,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261023-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261023T180000
 DTEND;TZID=Europe/London:20261023T181500
 SUMMARY:✅ 💬 Text: set vs set (no Article link)
@@ -368,7 +368,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261023-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261023T213000
 DTEND;TZID=Europe/London:20261023T214500
 SUMMARY:✅ 💬 House rules Q: nit button after winning pot
@@ -378,7 +378,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261024-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261024T180000
 DTEND;TZID=Europe/London:20261024T181500
 SUMMARY:✅ 💬 Text: in a cooler nobody plays badly (no Article link)
@@ -388,7 +388,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261024-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261024T213000
 DTEND;TZID=Europe/London:20261024T214500
 SUMMARY:✅ 💬 House rules Q: slow-roll in a friendly game
@@ -398,7 +398,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261025-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261025T180000
 DTEND;TZID=Europe/London:20261025T181500
 SUMMARY:✅ 💬 Text: why didn't one of them fold? (no Article link)
@@ -408,7 +408,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261025-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261025T213000
 DTEND;TZID=Europe/London:20261025T214500
 SUMMARY:✅ 🤔 Would You Call? Second pair vs river barrel
@@ -418,7 +418,7 @@ CATEGORIES:would_you_call
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261026-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261026T180000
 DTEND;TZID=Europe/London:20261026T181500
 SUMMARY:✅ 📰 Coolers Article satellite: Kings vs queens (week's Article link)
@@ -428,7 +428,7 @@ CATEGORIES:satellite
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261026-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261026T213000
 DTEND;TZID=Europe/London:20261026T214500
 SUMMARY:✅ 🎬 Tom Dwan just let him hit the nut flush
@@ -438,7 +438,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261027-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261027T180000
 DTEND;TZID=Europe/London:20261027T181500
 SUMMARY:✅ Thread 01: 5 leaks I'd fix first
@@ -448,7 +448,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261027-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261027T213000
 DTEND;TZID=Europe/London:20261027T214500
 SUMMARY:✅ 🎬 Antonius bets $75K into my trip kings. I'm calling... right?
@@ -458,7 +458,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261028-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261028T180000
 DTEND;TZID=Europe/London:20261028T181500
 SUMMARY:✅ 💬 Filler: pocket jacks under the gun
@@ -468,7 +468,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261028-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261028T213000
 DTEND;TZID=Europe/London:20261028T214500
 SUMMARY:✅ 🎬 Rampage was SURE this was a bluff
@@ -478,7 +478,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261029-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261029T180000
 DTEND;TZID=Europe/London:20261029T181500
 SUMMARY:✅ 💬 Filler: straddles make live games better?
@@ -488,7 +488,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261029-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261029T213000
 DTEND;TZID=Europe/London:20261029T214500
 SUMMARY:✅ 💬 Text: sickest cooler ask (no Article link)
@@ -498,7 +498,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261030-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261030T180000
 DTEND;TZID=Europe/London:20261030T181500
 SUMMARY:✅ 💬 Teach line: set mining 15-20x
@@ -508,7 +508,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261030-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261030T213000
 DTEND;TZID=Europe/London:20261030T214500
 SUMMARY:✅ 💬 Drama: Annette Obrestad WSOPE 2007
@@ -518,7 +518,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261031-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261031T180000
 DTEND;TZID=Europe/London:20261031T181500
 SUMMARY:✅ 💬 House rules Q: joke raise binding
@@ -528,7 +528,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261031-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261031T213000
 DTEND;TZID=Europe/London:20261031T214500
 SUMMARY:✅ 💬 Teach line: pot odds
@@ -538,7 +538,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261101-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261101T180000
 DTEND;TZID=Europe/London:20261101T181500
 SUMMARY:✅ 💬 Poker Word of the Day: Hero call
@@ -548,7 +548,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261101-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261101T213000
 DTEND;TZID=Europe/London:20261101T214500
 SUMMARY:✅ 🎬 Bruce Buffer folds the best hand to the Main Event champ
@@ -558,7 +558,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261102-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261102T180000
 DTEND;TZID=Europe/London:20261102T181500
 SUMMARY:✅ 📰 Hero Calls Article satellite: calling station vs hero caller (week's Article link)
@@ -568,7 +568,7 @@ CATEGORIES:satellite
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261102-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261102T213000
 DTEND;TZID=Europe/London:20261102T214500
 SUMMARY:✅ 🎬 Grinder kept saying "two red kings." Alan saw them in the mirror.
@@ -578,7 +578,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261103-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261103T180000
 DTEND;TZID=Europe/London:20261103T181500
 SUMMARY:✅ 🎬 Aces vs kings on a 9-5-3 board. Who wins this?
@@ -588,7 +588,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261103-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261103T213000
 DTEND;TZID=Europe/London:20261103T214500
 SUMMARY:✅ 💬 House rules Q: exposed card mid-hand
@@ -598,7 +598,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261104-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261104T180000
 DTEND;TZID=Europe/London:20261104T181500
 SUMMARY:✅ 💬 Q: top set two-tone\, bet or slow-play
@@ -608,7 +608,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261104-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261104T213000
 DTEND;TZID=Europe/London:20261104T214500
 SUMMARY:✅ 🎬 Phil Hellmuth used his "see a card" with a full house
@@ -618,7 +618,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261105-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261105T180000
 DTEND;TZID=Europe/London:20261105T181500
 SUMMARY:✅ 💬 Teach line: blockers
@@ -628,7 +628,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261105-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261105T213000
 DTEND;TZID=Europe/London:20261105T214500
 SUMMARY:✅ 🎬 Tom Dwan just let him hit the nut flush
@@ -638,7 +638,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261106-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261106T213000
 DTEND;TZID=Europe/London:20261106T214500
 SUMMARY:✅ 🎬 Rampage hits his flush on the river. So does the boxer.
@@ -648,7 +648,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261107-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261107T180000
 DTEND;TZID=Europe/London:20261107T181500
 SUMMARY:💬 The same garbage hand won the World Series twice.
@@ -658,7 +658,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261107-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261107T213000
 DTEND;TZID=Europe/London:20261107T214500
 SUMMARY:✅ 🎬 Aces facing a $75K river bet. Call or fold?
@@ -668,7 +668,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261108-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261108T180000
 DTEND;TZID=Europe/London:20261108T181500
 SUMMARY:💬 Live 1/2\, you open AK to 10 from the hijack. Button 3-bets to 35\, folds back to you. 200 deep\, button has 3-bet once in 4 hours. Call\, 4-bet\, or fold?
@@ -678,7 +678,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261108-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261108T213000
 DTEND;TZID=Europe/London:20261108T214500
 SUMMARY:✅ 🎬 Turned flush\, facing an all-in AND a call. What do you do?
@@ -688,7 +688,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261109-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261109T180000
 DTEND;TZID=Europe/London:20261109T181500
 SUMMARY:💬 An amateur on a $225 satellite won $8.25 million.
@@ -698,7 +698,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261109-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261109T213000
 DTEND;TZID=Europe/London:20261109T214500
 SUMMARY:✅ 🎬 Short: Rampage folds a straight to a $174\,900 river shove (HCL)
@@ -708,7 +708,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261110-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261110T180000
 DTEND;TZID=Europe/London:20261110T181500
 SUMMARY:✅ Community post (TBD)
@@ -718,7 +718,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261110-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261110T213000
 DTEND;TZID=Europe/London:20261110T214500
 SUMMARY:✅ 🎬 Short: Madden folds kings vs Feinstein's turn shove (HSP Live)
@@ -728,7 +728,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261111-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261111T180000
 DTEND;TZID=Europe/London:20261111T181500
 SUMMARY:💬 Be honest. Is limping pocket aces in a loose live game ever the right play\, or is it just ego?
@@ -738,7 +738,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261111-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261111T213000
 DTEND;TZID=Europe/London:20261111T214500
 SUMMARY:✅ 🎬 Short: Texas Mike bluffs $600K with six high vs Kirk Brown's jack high (HSP Live)
@@ -748,7 +748,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261112-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261112T180000
 DTEND;TZID=Europe/London:20261112T181500
 SUMMARY:💬 He was down to about 2\,000 chips at a final table with over 500\,000 in play.
@@ -758,7 +758,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261112-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261112T213000
 DTEND;TZID=Europe/London:20261112T214500
 SUMMARY:✅ 🎬 Short recut 61: He four-bets seven-deuce into pocket aces
@@ -768,7 +768,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261113-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261113T180000
 DTEND;TZID=Europe/London:20261113T181500
 SUMMARY:✅ Thread 03: 5 times folding top pair is free
@@ -778,7 +778,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261113-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261113T213000
 DTEND;TZID=Europe/London:20261113T214500
 SUMMARY:✅ 🎬 He has a flush. Would you fold? 👀
@@ -788,7 +788,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261114-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261114T180000
 DTEND;TZID=Europe/London:20261114T181500
 SUMMARY:✅ 🎬 Short 88 Togi: shoves blind three-way (HCL)
@@ -798,7 +798,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261114-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261114T213000
 DTEND;TZID=Europe/London:20261114T214500
 SUMMARY:✅ 🎬 Short recut 62: Three players all in. He calls with pocket sevens
@@ -808,7 +808,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261115-1500@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261115T150000
 DTEND;TZID=Europe/London:20261115T151500
 SUMMARY:✅ 🎬 Short 87 Togi: bluff vs Peter's pocket nines (HCL)
@@ -818,7 +818,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261115-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261115T180000
 DTEND;TZID=Europe/London:20261115T181500
 SUMMARY:✅ 🎬 Short 90 Togi: two pair river raise (HCL)
@@ -828,7 +828,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261115-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261115T213000
 DTEND;TZID=Europe/London:20261115T214500
 SUMMARY:✅ 🎬 Short 91 Togi: ace-high facing a shove (HCL)
@@ -838,187 +838,187 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261116-1500@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261116T150000
 DTEND;TZID=Europe/London:20261116T151500
-SUMMARY:🎬 Short 93: Togi HCL
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 93-mikki-ace-king-felted\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-king. $21\,000. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track final batch\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-22 18:00 -> 2026-11-17 15:00 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-17 15:00 -> 2026-11-16 15:00 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT
+SUMMARY:✅ 🎬 Short 93: Togi HCL
+DESCRIPTION:Status: POSTED\nClip slug: 93-mikki-ace-king-felted\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-king. $21\,000. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track final batch\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-22 18:00 -> 2026-11-17 15:00 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-17 15:00 -> 2026-11-16 15:00 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261116-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261116T180000
 DTEND;TZID=Europe/London:20261116T181500
-SUMMARY:🎬 Short 89: Togi pair of jacks fold (HCL)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 89-togi-pair-of-jacks-fold\nClip status: render NOT found on box\nPost text (as scheduled on X):\nPair of jacks. Togi\, $43\,250 to call. Would you fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track\; released by Clip Lab 14 Nov 22:27\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-19 18:00 -> 2026-11-16 18:00 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short 89: Togi pair of jacks fold (HCL)
+DESCRIPTION:Status: POSTED\nClip slug: 89-togi-pair-of-jacks-fold\nClip status: render NOT found on box\nPost text (as scheduled on X):\nPair of jacks. Togi\, $43\,250 to call. Would you fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track\; released by Clip Lab 14 Nov 22:27\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-19 18:00 -> 2026-11-16 18:00 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261116-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261116T213000
 DTEND;TZID=Europe/London:20261116T214500
-SUMMARY:🎬 Short 94: Togi HCL
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 94-togi-ace-three-announced-shove\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-three. Togi announced a $13\,350 shove. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track final batch\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-23 18:00 -> 2026-11-17 21:30 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-17 21:30 -> 2026-11-16 21:30 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short 94: Togi HCL
+DESCRIPTION:Status: POSTED\nClip slug: 94-togi-ace-three-announced-shove\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-three. Togi announced a $13\,350 shove. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track final batch\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-23 18:00 -> 2026-11-17 21:30 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-17 21:30 -> 2026-11-16 21:30 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261117-1500@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261117T150000
 DTEND;TZID=Europe/London:20261117T151500
-SUMMARY:🎬 Short 86 Togi: ace-seven $78K all in (HCL)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 86-togi-ace-seven-78k\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-seven. $78\,000 all in. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Ben OK in own words 14 Nov 16:26 ('push all the togi clips')\; picker GMT\; verified\; moved 2026-11-18 21:30 -> 2026-11-16 15:00 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-16 15:00 -> 2026-11-17 15:00 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT
+SUMMARY:✅ 🎬 Short 86 Togi: ace-seven $78K all in (HCL)
+DESCRIPTION:Status: POSTED\nClip slug: 86-togi-ace-seven-78k\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-seven. $78\,000 all in. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Ben OK in own words 14 Nov 16:26 ('push all the togi clips')\; picker GMT\; verified\; moved 2026-11-18 21:30 -> 2026-11-16 15:00 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-16 15:00 -> 2026-11-17 15:00 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261117-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261117T180000
 DTEND;TZID=Europe/London:20261117T181500
-SUMMARY:Thread 04: 5 beginner myths that still cost buy-ins
-DESCRIPTION:Status: routine_live_post\nClip slug: thread-04-beginner-myths\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips)\; routine_live_post set 6 Nov after pre-post check (NLHE\, no hashtags/links) Shifted Fri 13 -> Tue 17 on 9 Nov after outage.
+SUMMARY:✅ Thread 04: 5 beginner myths that still cost buy-ins
+DESCRIPTION:Status: POSTED\nClip slug: thread-04-beginner-myths\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips)\; routine_live_post set 6 Nov after pre-post check (NLHE\, no hashtags/links) Shifted Fri 13 -> Tue 17 on 9 Nov after outage.
 TRANSP:TRANSPARENT
 CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261117-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261117T213000
 DTEND;TZID=Europe/London:20261117T214500
-SUMMARY:🎬 Short 92: Togi HCL
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 92-togi-nine-eight-moment\nClip status: render NOT found on box\nPost text (as scheduled on X):\nNine-eight. $23\,000 all in. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track final batch\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-21 18:00 -> 2026-11-16 21:30 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-16 21:30 -> 2026-11-17 21:30 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT
+SUMMARY:✅ 🎬 Short 92: Togi HCL
+DESCRIPTION:Status: POSTED\nClip slug: 92-togi-nine-eight-moment\nClip status: render NOT found on box\nPost text (as scheduled on X):\nNine-eight. $23\,000 all in. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Togi fast track final batch\; Ben's own 16:26 'push all the togi clips'\; scheduled on X 14 Nov\, picker GMT\, verified\; moved 2026-11-21 18:00 -> 2026-11-16 21:30 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; moved 2026-11-16 21:30 -> 2026-11-17 21:30 14 Nov 23:53 (Ben: non-upsets at end of Togi run)\, verified X GMT
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261118-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261118T180000
 DTEND;TZID=Europe/London:20261118T181500
-SUMMARY:🎬 Short 95: Togi A2 two pair jams flop\, Mikki folds A7 (HCL)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 95-togi-first-hand-back-jam\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTogi\, $10\,000 pot. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov\; non-upset Togi filler\, after Togi run (Ben's 16:26 'push all the togi clips' + 23:47 non-upsets at end)\; scheduled on X 15 Nov 12:20\, picker GMT\, verified
+SUMMARY:✅ 🎬 Short 95: Togi A2 two pair jams flop\, Mikki folds A7 (HCL)
+DESCRIPTION:Status: POSTED\nClip slug: 95-togi-first-hand-back-jam\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTogi\, $10\,000 pot. Call or fold? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov\; non-upset Togi filler\, after Togi run (Ben's 16:26 'push all the togi clips' + 23:47 non-upsets at end)\; scheduled on X 15 Nov 12:20\, picker GMT\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261118-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261118T213000
 DTEND;TZID=Europe/London:20261118T214500
-SUMMARY:🎬 Pocket sixes vs tens and AQ. $12\,315. Would you call? 👀
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 78-yuki-sixes-rivers-six\nClip status: render NOT found on box\nPost text (as scheduled on X):\nPocket sixes vs tens and AQ. $12\,315. Would you call? 👀\n\n@LodgePokerClub @JayVNguyen\nNote: Clip Lab refill 13 Nov for Mon 16 (77 moved to Fri 13). Do not tag Yuki or Hai. Gem Filter: re-check Lodge X/Shorts Mon before 21:30 (one-off routine ~19:00 UK)\; hold if Lodge posts this hand first.\; moved 2026-11-16 21:30 -> 2026-11-18 21:30 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Pocket sixes vs tens and AQ. $12\,315. Would you call? 👀
+DESCRIPTION:Status: POSTED\nClip slug: 78-yuki-sixes-rivers-six\nClip status: render NOT found on box\nPost text (as scheduled on X):\nPocket sixes vs tens and AQ. $12\,315. Would you call? 👀\n\n@LodgePokerClub @JayVNguyen\nNote: Clip Lab refill 13 Nov for Mon 16 (77 moved to Fri 13). Do not tag Yuki or Hai. Gem Filter: re-check Lodge X/Shorts Mon before 21:30 (one-off routine ~19:00 UK)\; hold if Lodge posts this hand first.\; moved 2026-11-16 21:30 -> 2026-11-18 21:30 on 14 Nov 23:16 (Ben: 3 Togi a day 15:00/18:00/21:30)\, verified on X GMT\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261119-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261119T180000
 DTEND;TZID=Europe/London:20261119T181500
-SUMMARY:🎬 Short 97
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 97-manny-nines-full-ayden-flush\nClip status: render NOT found on box\nPost text (as scheduled on X):\nHe turned a flush. $10\,260. Call or fold? 👀\n\n@texascardhouse\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; scheduled on X 15 Nov ~13:20\, picker GMT\, verified (queue 38)
+SUMMARY:✅ 🎬 Short 97
+DESCRIPTION:Status: POSTED\nClip slug: 97-manny-nines-full-ayden-flush\nClip status: render NOT found on box\nPost text (as scheduled on X):\nHe turned a flush. $10\,260. Call or fold? 👀\n\n@texascardhouse\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; scheduled on X 15 Nov ~13:20\, picker GMT\, verified (queue 38)\; media swapped on X 18 Nov ~21:56 UK (Clip Lab dead-air audio fix)\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261119-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261119T213000
 DTEND;TZID=Europe/London:20261119T214500
-SUMMARY:🎬 Short recut 64: He shoves two pair into a made flush
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 64-husker-matt-jacks-full-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nHusker Matt shoves two pair into a made flush. Call or fold?\n\n@ChampionsClubTX\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short recut 64: He shoves two pair into a made flush
+DESCRIPTION:Status: POSTED\nClip slug: 64-husker-matt-jacks-full-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTwo pair shoves into a made flush. $2\,435 pot. Call or fold? 👀\n\n@ChampionsClubTX\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified\; hook re-edited on X 18 Nov ~13:03 UK per Head of X critic fix (no famous name\, add $ pot)\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261120-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261120T180000
 DTEND;TZID=Europe/London:20261120T181500
-SUMMARY:Thread 05: 5 bankroll rules that would have saved me thousands
-DESCRIPTION:Status: routine_live_post\nClip slug: thread-05-bankroll\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips). Draft ready for Poster\; posts live via tips routine (X cannot schedule threads). | 14 Nov: added to tips routine\, posts live 18:00 UK (Ben standing OK 4 Nov 12:46).
+SUMMARY:✅ Thread 05: 5 bankroll rules that would have saved me thousands
+DESCRIPTION:Status: POSTED\nClip slug: thread-05-bankroll\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips). Draft ready for Poster\; posts live via tips routine (X cannot schedule threads). | 14 Nov: added to tips routine\, posts live 18:00 UK (Ben standing OK 4 Nov 12:46).
 TRANSP:TRANSPARENT
 CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261120-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261120T213000
 DTEND;TZID=Europe/London:20261120T214500
-SUMMARY:🎬 Short 79: Harut T9h runner-runner flush v AI Guy\, $114\,450\, HCL
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nPost text (as scheduled on X):\nHarut\, ten-nine suited. 6% on the flop. Call or fold? 👀\n\n@HCLPokerShow @aiguybrandon\nNote: Booked 13 Nov 18:55 UK (picker EST\, 4:30 PM). Flush clip\; Thu 19 clip 64 also involves a made flush.\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short 79: Harut T9h runner-runner flush v AI Guy\, $114\,450\, HCL
+DESCRIPTION:Status: POSTED\nPost text (as scheduled on X):\nHarut\, ten-nine suited. 6% on the flop. $114\,450 pot. Call or fold? 👀\n\n@HCLPokerShow @aiguybrandon\nNote: Booked 13 Nov 18:55 UK (picker EST\, 4:30 PM). Flush clip\; Thu 19 clip 64 also involves a made flush.\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified\; hook edited on X 20 Nov ~13:10 UK per Head of X critic fix\, verified on scheduled list (9:30 PM\, video kept\, queue 30)
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261121-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261121T180000
 DTEND;TZID=Europe/London:20261121T181500
-SUMMARY:🎬 Short 100
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 100-togi-folds-ace-six-peter\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTogi\, $12\,100 to call. Fold ace-six? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; scheduled on X 15 Nov ~13:20\, picker GMT\, verified (queue 38)
+SUMMARY:✅ 🎬 Short 100
+DESCRIPTION:Status: POSTED\nClip slug: 100-togi-folds-ace-six-peter\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTogi\, $12\,100 to call. Fold ace-six? 👀\n\n@ShaneStoffer @HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; scheduled on X 15 Nov ~13:20\, picker GMT\, verified (queue 38) Media swapped 19 Nov 2026 with audio-fixed re-render\, new MD5 dd5b71ed1246926fe16b268b0009d3aa. md5 field corrected 20 Nov.
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261121-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261121T213000
 DTEND;TZID=Europe/London:20261121T214500
-SUMMARY:🎬 Short recut 65: Doc folds pocket aces. Thai is 3% to win
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 65-thai-runner-runner-broadway-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nDoc\, pocket aces. Thai is all in at 3%. Do you fold?\n\n@ChampionsClubTX\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short recut 65: Doc folds pocket aces. Thai is 3% to win
+DESCRIPTION:Status: POSTED\nClip slug: 65-thai-runner-runner-broadway-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nDoc\, pocket aces. Two all-ins and a raise in front. $5\,830 pot. Call or fold? 👀\n\n@ChampionsClubTX\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified\; hook edited on X 21 Nov ~13:03 UK per Head of X critic round 1\, verified on scheduled list (queue 29). Media re-render pending Head of X pass. Media swapped on X 21 Nov ~13:14 UK with spoiler-free re-render (Head of X pass round 2)\, verified (queue 29\, 0:24).
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261122-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261122T180000
 DTEND;TZID=Europe/London:20261122T181500
-SUMMARY:🎬 Short 99
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 99-drake-black-kings-gage-eights\nClip status: render NOT found on box\nPost text (as scheduled on X):\nBlack kings. $5\,135 pot. Call the river? 👀\n\n@LodgePokerClub\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; scheduled on X 15 Nov ~13:20\, picker GMT\, verified (queue 38)
+SUMMARY:✅ 🎬 Short 99
+DESCRIPTION:Status: POSTED\nClip slug: 99-drake-black-kings-gage-eights\nClip status: render NOT found on box\nPost text (as scheduled on X):\nBlack kings. $650 to bet into $3\,835 on the river. Bet or check? 👀\n\n@LodgePokerClub\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; scheduled on X 15 Nov ~13:20\, picker GMT\, verified (queue 38) Media swapped 19 Nov 2026 with audio-fixed re-render\, new MD5 1e285a6e63cc9708d1596622d41309de.\; hook edited on X 21 Nov ~13:03 UK per Head of X critic round 1\, verified on scheduled list (queue 29). Media re-render pending Head of X pass. Media swapped on X 21 Nov ~13:41 UK with re-render matching new hook (Head of X pass)\, verified (queue 29\, 0:25).
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261122-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261122T213000
 DTEND;TZID=Europe/London:20261122T214500
-SUMMARY:🎬 Short mystery: Keating pot-size river bet vs Palmer (HCL)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 60-keating-nine-four-mystery\nClip status: render NOT found on box\nPost text (as scheduled on X):\nKeating bets $120\,000 into $130\,000. Call or fold?\n\n@Mister_Keating @HCLPokerShow\nNote: auto-approved short format (mystery card)\; Clip Lab handoff 1 Nov\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short mystery: Keating pot-size river bet vs Palmer (HCL)
+DESCRIPTION:Status: POSTED\nClip slug: 60-keating-nine-four-mystery\nClip status: render NOT found on box\nPost text (as scheduled on X):\nKeating bets $120\,000 into $130\,000. Call or fold?\n\n@Mister_Keating @HCLPokerShow\nNote: auto-approved short format (mystery card)\; Clip Lab handoff 1 Nov\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
-UID:slot-20261123-1800@devonstpoker
-DTSTAMP:20261116T084222Z
-DTSTART;TZID=Europe/London:20261123T180000
-DTEND;TZID=Europe/London:20261123T181500
-SUMMARY:🎬 Short 101: Greg top two calls river all-in vs Luda turned flush (HCL)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 101-greg-top-two-luda-flush\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTop two pair. $66\,950 pot. Call the all-in? 👀\n\n@HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov (rebuilt)\; 18:00 clips-only\; scheduled on X 15 Nov 13:35\, picker GMT\, verified (queue 39)
+UID:slot-20261123-1500@devonstpoker
+DTSTAMP:20261126T084556Z
+DTSTART;TZID=Europe/London:20261123T150000
+DTEND;TZID=Europe/London:20261123T151500
+SUMMARY:✅ 🎬 Short 106: Lexo pocket eights one-outer vs Gage kings (Lodge)
+DESCRIPTION:Status: POSTED\nClip slug: 106-lexo-eights-one-outer-gage-kings\nClip status: render NOT found on box\nPost text (as scheduled on X):\nPocket eights shoves into kings. $9\,170 pot. Call or fold? 👀\n\n@LodgePokerClub\nNote: Clip Lab ready 22 Nov\; Head of X passed 22 Nov 14:12\; swapped into the existing clip 101 post on X 22 Nov ~14:15 (video + text)\, verified one copy Mon 6:00 PM\, queue 27\; trial 15:00 slot 23–29 Nov\, Ben approved 22 Nov\; moved 18:00->15:00 on X 22 Nov ~18:35\, picker GMT\, verified (queue 26)
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261123-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261123T213000
 DTEND;TZID=Europe/London:20261123T214500
-SUMMARY:🎬 Short recut 69: Pocket queens against pocket kings
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 69-atm-queens-vs-kings-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nATM\, pocket queens against pocket kings. Call or fold?\n\n@ChampionsClubTX\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; moved from 2026-12-01 on 4 Nov (5/week\, Ben OK 4 Nov 12:44)\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short recut 69: Pocket queens against pocket kings
+DESCRIPTION:Status: POSTED\nClip slug: 69-atm-queens-vs-kings-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nATM\, pocket queens against pocket kings. Call or fold?\n\n@ChampionsClubTX\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; moved from 2026-12-01 on 4 Nov (5/week\, Ben OK 4 Nov 12:44)\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261124-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261124T180000
 DTEND;TZID=Europe/London:20261124T181500
 SUMMARY:Thread 06: 5 times I'd actually fire a bluff at live 1/2
@@ -1028,47 +1028,47 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261124-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261124T213000
 DTEND;TZID=Europe/London:20261124T214500
-SUMMARY:🎬 Short recut 66: "They say that's a hand to crack aces"
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 66-stephen-54s-vs-aces-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\n"They say that's a hand to crack aces." $4\,085. Call or fold?\n\n@bestbet_jax\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short recut 66: "They say that's a hand to crack aces"
+DESCRIPTION:Status: POSTED\nClip slug: 66-stephen-54s-vs-aces-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\n"They say that's a hand to crack aces." $4\,085. Call or fold?\n\n@bestbet_jax\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
-UID:slot-20261125-1800@devonstpoker
-DTSTAMP:20261116T084222Z
-DTSTART;TZID=Europe/London:20261125T180000
-DTEND;TZID=Europe/London:20261125T181500
-SUMMARY:🎬 Short 103: Arthur boat vs Marc trip kings (Bally Poker Live / Commerce)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 103-arthur-boat-marc-trip-kings\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTrip kings. $81\,500 pot. Call the shove? 👀\n\n@CommerceCasino\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; verified on X 13:52 UK
+UID:slot-20261125-1500@devonstpoker
+DTSTAMP:20261126T084556Z
+DTSTART;TZID=Europe/London:20261125T150000
+DTEND;TZID=Europe/London:20261125T151500
+SUMMARY:✅ 🎬 Short 103: Arthur boat vs Marc trip kings (Bally Poker Live / Commerce)
+DESCRIPTION:Status: POSTED\nClip slug: 103-arthur-boat-marc-trip-kings\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTrip kings. $81\,500 pot. Call the shove? 👀\n\n@CommerceCasino\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; verified on X 13:52 UK\; trial 15:00 slot 23–29 Nov\, Ben approved 22 Nov\; moved 18:00->15:00 on X 22 Nov ~18:35\, picker GMT\, verified (queue 26)
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261125-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261125T213000
 DTEND;TZID=Europe/London:20261125T214500
-SUMMARY:🎬 Short recut 70: He jams top pair into a flopped straight
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 70-mitch-runner-runner-boat-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nMitch jams $24\,540 into a flopped straight. Call or fold?\n\n@tch_dallas\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; moved from 2026-12-03 on 4 Nov (5/week\, Ben OK 4 Nov 12:44)\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
+SUMMARY:✅ 🎬 Short recut 70: He jams top pair into a flopped straight
+DESCRIPTION:Status: POSTED\nClip slug: 70-mitch-runner-runner-boat-recut\nClip status: render NOT found on box\nPost text (as scheduled on X):\nMitch jams $24\,540 into a flopped straight. Call or fold?\n\n@tch_dallas\nNote: auto-approved short format\; backlog recut (Clip Lab 1 Nov)\; scheduled on X 1 Nov\; moved from 2026-12-03 on 4 Nov (5/week\, Ben OK 4 Nov 12:44)\; hook edited on X 15 Nov ~12:05 per Head of X hook rule\, verified
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
-UID:slot-20261126-1800@devonstpoker
-DTSTAMP:20261116T084222Z
-DTSTART;TZID=Europe/London:20261126T180000
-DTEND;TZID=Europe/London:20261126T181500
+UID:slot-20261126-1500@devonstpoker
+DTSTAMP:20261126T084556Z
+DTSTART;TZID=Europe/London:20261126T150000
+DTEND;TZID=Europe/London:20261126T151500
 SUMMARY:🎬 Short 102: Harut ace-queen vs Francisco QJ (HCL)
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 102-harut-ace-queen-francisco-qj\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-queen. $26\,550 all in. Call the shove? 👀\n\n@HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; verified on X 13:52 UK
+DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 102-harut-ace-queen-francisco-qj\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce-queen. $26\,550 all in. Call the shove? 👀\n\n@HCLPokerShow\nNote: Clip Lab AUTO-APPROVED 15 Nov\; 18:00 clips-only slot\; verified on X 13:52 UK\; trial 15:00 slot 23–29 Nov\, Ben approved 22 Nov\; moved 18:00->15:00 on X 22 Nov ~18:35\, picker GMT\, verified (queue 26)
 TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261126-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261126T213000
 DTEND;TZID=Europe/London:20261126T214500
 SUMMARY:🎬 Short recut 67: Ace-high shoves $10\,190 into pocket tens
@@ -1078,7 +1078,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261127-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261127T180000
 DTEND;TZID=Europe/London:20261127T181500
 SUMMARY:Thread 07: 5 short-handed 1/2 adjustments
@@ -1088,7 +1088,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261127-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261127T213000
 DTEND;TZID=Europe/London:20261127T214500
 SUMMARY:🎬 $834\,000. Fours are ahead. What hits the river? 👀
@@ -1098,7 +1098,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261128-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261128T213000
 DTEND;TZID=Europe/London:20261128T214500
 SUMMARY:🎬 Short recut 68: Ace-three calls off against ace-king
@@ -1108,7 +1108,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261129-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261129T213000
 DTEND;TZID=Europe/London:20261129T214500
 SUMMARY:🎬 Short: Airball mystery\, bets into top set with 8% on the turn (HCL)
@@ -1118,7 +1118,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261130-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261130T213000
 DTEND;TZID=Europe/London:20261130T214500
 SUMMARY:🎬 Short 81: 81-alexi-last-nine (Texas Card House)
@@ -1128,7 +1128,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261201-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261201T213000
 DTEND;TZID=Europe/London:20261201T214500
 SUMMARY:🎬 Short recut 72: Set of jacks. $7\,000 overbet on the river
@@ -1138,7 +1138,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261202-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261202T213000
 DTEND;TZID=Europe/London:20261202T214500
 SUMMARY:🎬 Short 84: 84-sashimi-queens-full (HCL)
@@ -1148,7 +1148,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261203-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261203T213000
 DTEND;TZID=Europe/London:20261203T214500
 SUMMARY:🎬 Short 80: Yuki AJ top two calls San's 85 river shove\, $39\,715\, Lodge
@@ -1158,7 +1158,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261204-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261204T213000
 DTEND;TZID=Europe/London:20261204T214500
 SUMMARY:🎬 Short 82: 82-optimize-k9-three-outer (Texas Card House)
@@ -1168,7 +1168,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261205-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261205T213000
 DTEND;TZID=Europe/London:20261205T214500
 SUMMARY:🎬 Short recut 71: Pocket kings all in. He gets called by aces
@@ -1178,7 +1178,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261206-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261206T213000
 DTEND;TZID=Europe/London:20261206T214500
 SUMMARY:🎬 Short mystery: Keating check-raises river to $200K (HCL)
@@ -1188,7 +1188,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261207-1800@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261207T180000
 DTEND;TZID=Europe/London:20261207T181500
 SUMMARY:🎬 Short 98
@@ -1198,7 +1198,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261207-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261207T213000
 DTEND;TZID=Europe/London:20261207T214500
 SUMMARY:🎬 Short recut 63: Ace-four suited all in against pocket aces
@@ -1208,7 +1208,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261208-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261208T213000
 DTEND;TZID=Europe/London:20261208T214500
 SUMMARY:🎬 Short 83: 83-ryder-nines-full (Texas Card House)
@@ -1218,7 +1218,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261209-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261209T213000
 DTEND;TZID=Europe/London:20261209T214500
 SUMMARY:🎬 Short: Papo MC calls Elamawy's river bluff with ten high (HSP Live)
@@ -1228,7 +1228,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261210-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261210T213000
 DTEND;TZID=Europe/London:20261210T214500
 SUMMARY:🎬 Short 96: Carlos 88 two-outer eights full over Yuki trip aces (TCH)
@@ -1237,8 +1237,18 @@ TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
+UID:slot-20261213-2130@devonstpoker
+DTSTAMP:20261126T084556Z
+DTSTART;TZID=Europe/London:20261213T213000
+DTEND;TZID=Europe/London:20261213T214500
+SUMMARY:🎬 Short 104 mystery: Jeff the Cash KQ top pair turn shove\, Peter calls (66 hidden) (HCL)
+DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: 104-jeff-top-pair-peter-mystery\nClip status: render NOT found on box\nPost text (as scheduled on X):\nJeff the Cash\, top pair. $153\,200 pot. Would you call with sixes? 👀\n\n@HCLPokerShow\nNote: mystery Sunday\; spoiler-free (HCL posted own clip). Booked 18 Nov 00:48 UK as 4:30 PM EST = 21:30 GMT (picker now shows Eastern on box network)\; 18 Nov: no longer mystery (Ben via Clip Lab)\, new hook pending final MD5 from Clip Lab\, then swap text+media on X
+TRANSP:TRANSPARENT
+CATEGORIES:clip
+END:VEVENT
+BEGIN:VEVENT
 UID:slot-20261217-2130@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261217T213000
 DTEND;TZID=Europe/London:20261217T214500
 SUMMARY:🎬 Short 85: 85-pair-of-fours-river-jam (HCL)
@@ -1248,7 +1258,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:routine-0805-daily@devonstpoker
-DTSTAMP:20261116T084222Z
+DTSTAMP:20261126T084556Z
 DTSTART;TZID=Europe/London:20261008T080500
 DTEND;TZID=Europe/London:20261008T082000
 SUMMARY:⏰ 08:05 queue routine (devonstpoker-3-day-schedule)
