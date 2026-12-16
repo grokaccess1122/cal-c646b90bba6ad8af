@@ -1,384 +1,4 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//DevonStPoker//Roadmap Builder//EN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:DevonStPoker Roadmap
-X-WR-TIMEZONE:Europe/London
-X-WR-CALDESC:@DevonStPoker X content roadmap (UK times). Auto-built from Poker Poster/Clip Lab files.
-REFRESH-INTERVAL;VALUE=DURATION:PT1H
-X-PUBLISHED-TTL:PT1H
-BEGIN:VTIMEZONE
-TZID:Europe/London
-X-LIC-LOCATION:Europe/London
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0000
-TZOFFSETTO:+0100
-TZNAME:BST
-DTSTART:19700329T010000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0000
-TZNAME:GMT
-DTSTART:19701025T020000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:slot-20261008-1200@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261008T120000
-DTEND;TZID=Europe/London:20261008T121500
-SUMMARY:✅ 🧊 Cooler clip #1 of triple (Cooler Files)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108150413342175646\nClip: TBD\, one of the cooler bank: tch-bobby-kk-vs-scott-qq\, tch-spooky-set-vs-david-nuts\, bestbet-mario-set-vs-hc\, bestbet-josh-george-tens-kicker\, bestbet-qq-dream-vs-george\, ccl-ari-boat-vs-chrisu-eightfull\nNote: Cooler triple day. Posted before the growth-fix 2-slot grid.
-TRANSP:TRANSPARENT
-CATEGORIES:cooler_clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261008-1330@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261008T133000
-DTEND;TZID=Europe/London:20261008T134500
-SUMMARY:✅ 🧊 Cooler clip #2 of triple (Cooler Files)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108173064659959813\nClip: TBD\, one of the cooler bank: tch-bobby-kk-vs-scott-qq\, tch-spooky-set-vs-david-nuts\, bestbet-mario-set-vs-hc\, bestbet-josh-george-tens-kicker\, bestbet-qq-dream-vs-george\, ccl-ari-boat-vs-chrisu-eightfull\nNote: Cooler triple day (deliberate back-to-back clips). Posted before the growth-fix.
-TRANSP:TRANSPARENT
-CATEGORIES:cooler_clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261008-1500@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261008T150000
-DTEND;TZID=Europe/London:20261008T151500
-SUMMARY:✅ 🧊 Cooler clip #3 of triple (Cooler Files)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108195711338598655\nClip: TBD\, one of the cooler bank: tch-bobby-kk-vs-scott-qq\, tch-spooky-set-vs-david-nuts\, bestbet-mario-set-vs-hc\, bestbet-josh-george-tens-kicker\, bestbet-qq-dream-vs-george\, ccl-ari-boat-vs-chrisu-eightfull\nNote: Cooler triple day. Posted before the growth-fix.
-TRANSP:TRANSPARENT
-CATEGORIES:cooler_clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261008-1900@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261008T190000
-DTEND;TZID=Europe/London:20261008T191500
-SUMMARY:✅ 🎬 Air Ball: Baba ten-high triple barrel
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108256115561755102\nClip slug: airball-baba-triple-barrel-bluff\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTen-high. Three barrels. Six grand on the river.\n\nKatie's pair of threes was ahead the whole way and still folded. Three barrels tell a story. Sometimes it's fiction.\n\nWould you call? 👇\n\nCredit: Champions Club Live\nhttps://www.youtube.com/watch?v=HarJ2PNgYEg&t=20006s\nNote: Posted Thu 8 19:00 with YouTube link in the main post (before the no-outside-links fix).
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261009-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261009T180000
-DTEND;TZID=Europe/London:20261009T181500
-SUMMARY:✅ 🤔 Would You Call? Ace-high vs river jam
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108603401135124615\nClip slug: wyc-acehigh\nClip status: render NOT found on box\nNote: Would You Call? Never reveal the result in the question post. Softened timing: answer drops with the clip. Existing text kept (null in manifest). From Fri 9 12:00.
-TRANSP:TRANSPARENT
-CATEGORIES:would_you_call
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261009-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261009T213000
-DTEND;TZID=Europe/London:20261009T214500
-SUMMARY:✅ 🎬 Hero call: ATM ace-high vs Bingo jam
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108656246244970951\nClip slug: tch-atm-acehigh-vs-bingo-jam\nOn-screen hook: ACE-HIGH CALL / HERO CALL\nCaption hook: Ace-high call vs a near-$2k jam. Bingo’s line = missed draw. Ace-high beats a bluff.\nCredit: TCH LIVE Poker Dallas $2/$5\nClip status: v5 rendered with teach-line VO\, in approved folders\nPost text (as scheduled on X):\nYou voted CALL or FOLD. Here's what happened.\n\nAce-high vs a near-$2k river jam. Bingo's line only makes sense as a missed draw\, and ace-high beats a bluff.\n\nvia @texascardhouse
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261010-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261010T180000
-DTEND;TZID=Europe/London:20261010T181500
-SUMMARY:✅ 🎬 House rules: betting line
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2108965793006575624\nClip slug: rules-betting-line\nClip status: render NOT found on box\nPost text (as scheduled on X):\nHe moves chips forward past the betting line... then pulls them back to resize.\n\nIs that a bet where you play? Does the line count in your room?\n\nAt this room\, a bet counts only when chips leave your hand.\n\nvia @ChampionsClubTX\nNote: no player names (Gem Filter brand-safety)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261010-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261010T213000
-DTEND;TZID=Europe/London:20261010T214500
-SUMMARY:✅ 🎬 Air Ball: Katie king-high raise vs ace-high
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2109018633368461411\nClip slug: airball-katie-k8-bets-off-acehigh\nClip status: render NOT found on box\nPost text (as scheduled on X):\nKing-high and a draw vs ace-high and the lead.\n\nHam bets $2\,500. Katie raises to $5\,000.\n\nWould you call with ace-high? 👇\n\nvia @ChampionsClubTX
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261011-1515@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261011T151500
-DTEND;TZID=Europe/London:20261011T153000
-SUMMARY:📌 Pin action (on hold)
-DESCRIPTION:Status: done\nArticle: Coolers Explained: Why Both Players Are Happy to Put All the Money In (https://x.com/DevonStPoker/status/2107873647033532534\, live 2026-10-07 17:40 UK)\nNote: Pin on hold pending Ben's OK on the profile refresh (the diagnosis suggests pinning the Coolers Explained Article). | Done 12 Oct: Hero Calls Article pinned.
-TRANSP:TRANSPARENT
-CATEGORIES:action
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261011-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261011T180000
-DTEND;TZID=Europe/London:20261011T181500
-SUMMARY:✅ 🎬 House rules: verbal fold full house
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2109328176086135248\nClip slug: rules-verbal-fold-full-house\nClip status: render NOT found on box\nPost text (as scheduled on X):\nFacing an all-in in PLO\, he says "I gotta fold"... then notices the six in his hand. Full house.\n\nShould his words count? What's the ruling in your room?\n\nVerbal is binding. Read your hand before you speak.\n\nvia @bestbet_jax\nNote: no player names (Gem Filter brand-safety)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261011-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261011T213000
-DTEND;TZID=Europe/London:20261011T214500
-SUMMARY:✅ 🎬 Hero call: Baba queen-high vs Katie's $900
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2109381021116268981\nClip slug: airball-baba-queen-high-hero-call\nClip status: render NOT found on box\nPost text (as scheduled on X):\nSame table\, same Katie. $900 on the river.\n\nNick Baba has Q♦10♦. No pair. Just queen-high.\n\nCall or fold? 👇\n\nvia @ChampionsClubTX
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261012-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261012T180000
-DTEND;TZID=Europe/London:20261012T181500
-SUMMARY:✅ 🎬 House rules: verbal amount fifteen
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2109690568506826914\nClip slug: rules-verbal-amount-fifteen\nClip status: render NOT found on box\nPost text (as scheduled on X):\nFacing a raise to $30\, he announces "fifteen"... but he means 150.\n\nDoes it play as 150\, or is he stuck with something else? What would your floor rule?\n\nSay the full number. Your words can become your bet.\n\nvia @ChampionsClubTX\nNote: no player names (Gem Filter brand-safety)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261012-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261012T213000
-DTEND;TZID=Europe/London:20261012T214500
-SUMMARY:✅ 🎬 4% Club: Mr. J 4-3 cracks kings
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2109743409225244738\nClip slug: 4pct-mrj-43s-cracks-kings\nClip status: render NOT found on box\nPost text (as scheduled on X):\n4-3 suited vs pocket kings. All in.\n\nMr. J is 21% to win and it is $5\,265 to call.\n\nCall or fold? 👇\n\nvia @ChampionsClubTX
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261013-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261013T180000
-DTEND;TZID=Europe/London:20261013T181500
-SUMMARY:✅ 💬 Drama: The $2.7 million in fake chips a toilet gave away (Christian Lusardi\, Borgata 2014)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2110052950902980749\nClip slug: drama-01\nClip status: render NOT found on box\nPost text (as scheduled on X):\nA man flushed $2.7 million in fake poker chips down a hotel toilet. The toilet is what caught him.\n\nIn January 2014\, the Borgata casino in Atlantic City was running its Winter Poker Open. Two days in\, guests at the nearby Harrah's hotel reported a sewer leak in their rooms.\n\nStaff traced it to poker chips in the pipes: 494 grey $5\,000 chips and nine $25\,000 chips. All Borgata tournament chips. All fake.\n\nProsecutors said Christian Lusardi\, a player from North Carolina\, ordered the chips online from a manufacturer in China and stuck counterfeit Borgata logos on them. An audit found 160 fake $5\,000 chips\, $800\,000 in face value\, had already been slipped into the tournament. Fearing he might be caught\, prosecutors said\, he flushed the rest.\n\nThe tournament was cancelled after three days. Lusardi pleaded guilty to trademark counterfeiting and criminal mischief and in October 2015 was sentenced to five years in prison. He was ordered to pay $463\,540 to the Borgata and $9\,455 to Harrah's for the plumbing.\n\n"Lusardi was playing with dirty money long before he flushed those chips down the toilet\," said Colonel Rick Fuentes of the New Jersey State Police.\n\nHere is the part most people miss: tournament chips can't be cashed in. So who was he stealing from? Everyone else in the tournament. Every chip is a slice of one shared prize pool. Add fake chips and every honest player's slice shrinks\, even though nobody touched their wallet.\n\nIf a crime takes a little from thousands of people instead of a lot from one person\, does it feel less wrong?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261013-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261013T213000
-DTEND;TZID=Europe/London:20261013T214500
-SUMMARY:✅ 💬 Would You Bet? Flopped full house 7-7 on 7-2-2
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2110105796013097294\nClip slug: filler-77-boat-slowplay\nClip status: render NOT found on box\nPost text (as scheduled on X):\nYou flop a full house. 7-7 on a 7-2-2 board.\n\nDo you bet straight away\, or check and hope they catch something?\n\nThere's no wrong answer\, but there's a best one.\nNote: Filler for held rules-exposed-card (Clip Lab money-shot fail)\; no self-reply
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261014-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261014T180000
-DTEND;TZID=Europe/London:20261014T181500
-SUMMARY:✅ 💬 Drama: Black Friday: the day $390 million became a promise (Full Tilt\, April 15\, 2011)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2110415342090514785\nClip slug: drama-02-text\nClip status: render NOT found on box\nPost text (as scheduled on X):\nOn April 15\, 2011\, American online poker players logged in and found a US government seizure notice. One site\, prosecutors later said\, owed players $390 million and had about $60 million in the bank.\n\nThat day\, federal prosecutors in Manhattan unsealed charges against people behind the three biggest poker sites serving the US: PokerStars\, Full Tilt Poker and Absolute Poker. The charges included bank fraud\, illegal gambling and money laundering. Players called it Black Friday.\n\nMost players assumed their balances were sitting safely in an account somewhere. At Full Tilt\, prosecutors alleged\, they weren't.\n\nIn September 2011\, the government alleged that Full Tilt owed players around $390 million worldwide but had roughly $60 million on hand\, and that it had paid more than $440 million to its owners\, including famous pros.\n\n"Full Tilt was not a legitimate poker company\, but a global Ponzi scheme\," said US Attorney Preet Bharara.\n\nThe outcomes differed. CEO Ray Bitar pleaded guilty in 2013 and agreed to forfeit $40 million\; the judge spared him prison because of a serious heart condition. Board members Howard Lederer and Chris Ferguson settled civil cases without admitting wrongdoing.\n\nPlayers were eventually rescued by a rival. In 2012\, PokerStars agreed a $731 million settlement with the US government\, without admitting wrongdoing\, and took over Full Tilt. By 2016\, about 45\,000 US players had been repaid roughly $114 million.\n\nThe lesson reaches well beyond poker: a balance on a screen is a promise\, not money in your hand. It is only worth as much as the honesty of whoever holds it.\n\nWhere do you keep money that you simply assume is safe?\nNote: text-only\, clip held for Ben approval
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261014-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261014T213000
-DTEND;TZID=Europe/London:20261014T214500
-SUMMARY:✅ 💬 Teach line: position (ace-jack button vs UTG)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2110468184029450735\nClip slug: filler-position-ace-jack\nClip status: render NOT found on box\nPost text (as scheduled on X):\nace-jack on the button and ace-jack under the gun are basically different hands.\n\nlast to act means you see everyone's move before you make yours. that info is free\, every single hand.\n\nwhich seat do you hate playing from most?\nNote: Filler for held rules-joke-raise-binding (Liam re-voice now ready\, rebook later)\; scheduled 2026-10-14 08:20 by daily queue\; no self-reply
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261015-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261015T180000
-DTEND;TZID=Europe/London:20261015T181500
-SUMMARY:✅ 💬 Drama: Phil Ivey's £7.7 million that Britain's Supreme Court called cheating (edge sorting\, Crockfords & Borgata)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2110777728966504750\nClip slug: drama-03-text\nClip status: render NOT found on box\nPost text (as scheduled on X):\nPhil Ivey won £7.7 million at a London casino in two days. The casino refused to pay. Five years later\, Britain's highest court said the casino was right.\n\nIvey is one of the most successful poker players ever. But in August 2012\, at Crockfords in Mayfair\, he was playing Punto Banco\, a form of baccarat where you simply bet on which hand will win. It is supposed to be pure chance.\n\nIvey and his associate\, Cheung Yin Sun\, used a technique called edge sorting. Some playing cards have tiny printing differences along their edges. Sun\, presenting it as superstition\, asked the dealer to turn certain cards around. The dealer had no idea why. Once the deck was set up\, Ivey could tell high cards from low ones before they were turned over.\n\nHe won about £7.7 million. Crockfords never paid.\n\nIvey sued. He openly described what he had done and insisted it was legitimate advantage play\, not cheating. The trial judge accepted that he genuinely believed that. In October 2017\, the UK Supreme Court unanimously ruled against him anyway.\n\n"He achieved the same result by duping the croupier\, and that is cheating as well\," Lord Hughes said\, summarising the judgment.\n\nA separate fight followed in America. Ivey and Sun had won $9.6 million at the Borgata in Atlantic City the same way. The casino paid\, then sued. A federal judge found no fraud but ruled they had broken their contract and ordered them to repay about $10.1 million. The sides settled in 2020 on undisclosed terms.\n\nThe idea worth keeping: spotting something others missed is skill. Quietly arranging the game so you can spot it is something else.\n\nWhere would you draw the line between being clever and being unfair?\nNote: text-only\, clip held for Ben approval | 16 Oct calendar refresh: confirmed posted on X
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261015-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261015T213000
-DTEND;TZID=Europe/London:20261015T214500
-SUMMARY:✅ 🎬 T7 Wild Wednesday Jerry runner-runner (music)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2110830571232604509\nClip slug: v6-T7\nClip status: render NOT found on box\nPost text (as scheduled on X):\nJacks into aces. Run it twice.\n\nRun two hands the Commish a set and 86%.\n\nRunning it twice cuts variance. It doesn't promise you a split. What do the last two cards do?\nNote: Ben approved 15 Oct 12:09 via Grok Bot (with-music)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261016-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261016T180000
-DTEND;TZID=Europe/London:20261016T181500
-SUMMARY:✅ 💬 Drama: UltimateBet 'God mode': the site where someone could see your cards (Russ Hamilton superuser scandal)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2111140111211696632\nClip slug: drama-04\nClip status: render NOT found on box\nPost text (as scheduled on X):\nFor more than four years\, someone at a major online poker site could see other players' face-down cards. The regulator named a former world champion.\n\nUltimateBet was one of the biggest poker sites of the 2000s. Like all online poker\, it ran on trust. You can't see the other players. You just have to believe nobody can see your cards either.\n\nIn early 2008\, players began complaining about accounts whose results made no sense. The Kahnawake Gaming Commission\, which licensed the site\, investigated.\n\nIts final report found that a hidden software tool had let certain accounts see opponents' cards in real time\, from June 2003 to December 2007. It identified 23 accounts using 117 usernames.\n\nThe commission said there was "clear and convincing evidence" that Russ Hamilton\, winner of the 1994 World Series of Poker Main Event\, was the main person responsible for and benefiting from the cheating. UltimateBet's owner was fined $1.5 million and ordered to refund more than $22 million to players.\n\nIn 2013\, a former employee released audio of a 2008 meeting. On it\, Hamilton can be heard saying: "I did take this money and I'm not trying to make it right\, so let's get that out of the way."\n\nHamilton was never criminally charged over the cheating. At the time\, online poker sat in a legal grey area.\n\nThe uncomfortable idea: in online poker you are not only betting against the other players. You are betting that the people who run the software are honest. Nobody at the table can see it when they aren't.\n\nHow much of your money do you trust to a system you have no way of checking?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot\; Clip Lab audio clip NOT used (unofficial leaked audio of named living person)\; source-only reply
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261016-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261016T213000
-DTEND;TZID=Europe/London:20261016T214500
-SUMMARY:✅ 🎬 T9 HCL KGao one-outer (music)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2111192959118884910\nClip slug: v6-T9\nClip status: render NOT found on box\nPost text (as scheduled on X):\nKGao jams king-queen into a trap... and walks into a second trap behind it.\n\nThen the turn gives Bear Jew a set. And Pipi already folded a king.\n\nCount the dead cards before you count the outs. How many does he have?\nNote: Ben approved 15 Oct 12:09 via Grok Bot (with-music)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261017-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261017T180000
-DTEND;TZID=Europe/London:20261017T181500
-SUMMARY:✅ 💬 Drama: Stu Ungar: $1 million\, then $800 (the greatest player who couldn't keep a dollar)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2111502500511801794\nClip slug: drama-05\nClip status: render NOT found on box\nPost text (as scheduled on X):\nStu Ungar won $1 million at the 1997 World Series of Poker. Eighteen months later\, he was found dead in a Las Vegas motel room with $800 in his pocket.\n\nUngar grew up on Manhattan's Lower East Side and was gambling for a living at 14\, beating gin rummy players several times his age.\n\nIn 1980 he entered his first Texas hold'em tournament: the World Series of Poker Main Event. He won it. He won it again in 1981.\n\nThen the years got away from him. He won and lost millions\, and struggled with drug addiction. By 1997\, according to the Las Vegas Sun\, he needed a friend to pay his way into the Main Event.\n\nHe won it a third time\, for $1 million in cash. On the broadcast\, he was asked if he would do things differently now.\n\n"There's nobody that ever beat me playing cards\," he said. "The only one that ever beat me was myself in my bad habits."\n\nTwo months later\, after paying some debts and losing heavily on horse and sports bets\, he was broke again. On November 22\, 1998\, he was found dead at the Oasis Motel\, aged 45. The coroner ruled the death accidental\, caused by heart disease brought on by his lifestyle.\n\nPoker has a word for what Ungar never managed: bankroll. It means keeping the money you play with separate from the money you live on\, and only risking what you can afford to lose. Being the best player at the table does not protect you from losing everything away from it.\n\nIs it harder to be brilliant at something\, or to be disciplined about it?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261017-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261017T213000
-DTEND;TZID=Europe/London:20261017T214500
-SUMMARY:✅ 🎬 T10 HCL Global Danny three-way runner-runner (music)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2111555348855181637\nClip slug: v6-T10\nClip status: render NOT found on box\nPost text (as scheduled on X):\nThree-way all in. Global Danny's king-queen is 7% after the flop.\n\nTwo players at risk. Two cards to come.\n\n7% means roughly one in fourteen. Tonight's the one?\nNote: Ben approved 15 Oct 12:09 via Grok Bot (with-music)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261018-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261018T180000
-DTEND;TZID=Europe/London:20261018T181500
-SUMMARY:✅ 💬 Drama: The $86 bluff that started the poker boom (Chris Moneymaker vs Sam Farha\, 2003)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2111864894928871734\nClip slug: drama-06\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAn accountant turned an $86 online tournament into $2.5 million. Then millions of people decided they could do it too.\n\nIn 2003\, Chris Moneymaker was a 27-year-old accountant from Tennessee. He had never played a live poker tournament.\n\nHe entered an $86 qualifier on PokerStars. It won him a seat in a bigger qualifier\, which won him a $10\,000 seat at the World Series of Poker Main Event in Las Vegas. For years the story said $39. PokerStars' own records later showed $86.\n\nThere were 839 players. Moneymaker reached the final two against Sam Farha\, a seasoned pro.\n\nThen came the hand. Moneymaker had nothing: king-high\, no pair. Farha had a pair of nines\, the better hand. On the last card\, Moneymaker bet everything. That is a bluff: betting big with a weak hand to make your opponent believe you are strong.\n\nFarha thought it over and folded the winning hand.\n\n"I know we're early in the century\, but that's the bluff of the century\," said ESPN commentator Norman Chad.\n\nMoneymaker went on to win the title and $2.5 million. Three years later\, the Main Event drew 8\,773 players. The poker boom had a face.\n\nThe lesson of that hand is not "be fearless". A bluff only works if the story makes sense. Moneymaker's earlier bets fitted a strong hand\, and the cards on the table offered several. Farha wasn't beaten by courage. He was beaten by a believable story.\n\nHave you ever been talked out of something you were right about\, just because the other person seemed so sure?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot\; clip not attached natively (third-party ESPN upload\, copyright risk)
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261018-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261018T213000
-DTEND;TZID=Europe/London:20261018T214500
-SUMMARY:✅ 🎬 T11 HCL Anastasia runner-runner boat (music)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2111917734787477629\nClip slug: v6-T11\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAdam flops a flush. Anastasia's queen-ten is 3%.\n\nShe's still in when the river comes\, and she bets.\n\nBig bet after a scare card: value\, or a story? Would you pay it off?\nNote: Ben approved 15 Oct 12:09 via Grok Bot (with-music)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261019-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261019T180000
-DTEND;TZID=Europe/London:20261019T181500
-SUMMARY:✅ 💬 Drama: Jamie Gold's $12 million and the voicemail that froze half of it (2006 WSOP)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2112227284451291592\nClip slug: drama-08\nClip status: render NOT found on box\nPost text (as scheduled on X):\nJamie Gold won $12 million at the World Series of Poker. Before he could collect it all\, a court froze half.\n\nIn 2006\, the World Series of Poker Main Event was the biggest it had ever been: 8\,773 players. Gold\, a former Hollywood talent agent\, outlasted them all and won $12 million.\n\nWithin weeks\, TV producer Crispin Leyser sued him. Leyser said Gold had promised him half the winnings in return for recruiting celebrities to wear a poker site's logo at the tournament.\n\nHis evidence was a voicemail. On the final day of the tournament\, according to Card Player\, Gold left a message promising Leyser "your half".\n\nGold had already withdrawn $6 million. A court froze the other $6 million\, which sat in the Rio casino's vault while lawyers argued. In December 2006\, the judge indicated Leyser would likely win his claim.\n\nIn February 2007 they settled. The terms were never disclosed. Their joint statement said: "Jamie always intended on sharing his winnings with Crispin."\n\nGold later called it a misunderstanding that should never have reached court.\n\nThis is one of poker's oldest problems. Players constantly make side deals: splitting winnings\, swapping percentages\, backing each other. Most are handshakes or text messages. They feel friendly when you make them. They feel very different once one side is suddenly holding $12 million.\n\nThe fix is boring and it works: if a promise could ever be worth real money\, write down exactly what it means before anyone wins.\n\nHave you ever made a casual promise that would look completely different if it were suddenly worth millions?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261019-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261019T213000
-DTEND;TZID=Europe/London:20261019T214500
-SUMMARY:✅ 🎬 T12 WPT Prime Lodge two-outer (music)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2112280123122786412\nClip slug: v6-T12\nClip status: render NOT found on box\nPost text (as scheduled on X):\nKenny turns the nut flush. 95% to win\, heads-up for the title.\n\nShri has exactly two cards left in the deck.\n\nThe nuts on the turn is a lead\, not a result. Anyone else ever lose with the nuts?\nNote: Ben approved 15 Oct 12:09 via Grok Bot (with-music)
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261020-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261020T180000
-DTEND;TZID=Europe/London:20261020T181500
-SUMMARY:✅ 💬 Drama: Ali Imsirovic: Player of the Year to a $320\,000 seizure (partial confession)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2112589671754498116\nClip slug: drama-09\nClip status: render NOT found on box\nPost text (as scheduled on X):\nIn 2021\, Ali Imsirovic was named poker's Player of the Year. Two years later\, he admitted multi-accounting\, a form of online poker cheating\, and said $320\,000 had been seized from him.\n\nImsirovic rose fast. He won the Poker Masters in 2018\, then spent the next years collecting big wins in the most expensive tournaments in the world.\n\nIn April 2022\, other high-stakes players said he had been banned by the online site GGPoker. The accusations included multi-accounting\, ghosting and real-time assistance.\n\nIn plain words: multi-accounting means entering the same tournament under several names\, so you get extra chances to win. Ghosting means someone secretly makes decisions for another player. Real-time assistance means software that tells you the best move while you play.\n\nHe stayed silent for more than a year\, and was barred from PokerGO's tournaments.\n\nIn June 2023 he posted a 30-minute video. He admitted multi-accounting\, confirmed the GGPoker ban and said the site seized $320\,000. He also admitted going back to it briefly after he had been caught.\n\n"I have multi-accounted a bunch\, so I have no interest in denying that. It happened. I regret it\, but it happened\," he said.\n\nBut he firmly denied using real-time assistance or ghosting\, and rejected other accusations against him. Much of the poker world reacted badly\, feeling he spent more time on what he didn't do than on what he did.\n\nThat is the strange power of a partial confession. Admitting one thing can make your other denials sound more believable. It can also make people wonder what else you haven't admitted.\n\nWhen someone admits part of what they're accused of\, do you trust their denials more\, or less?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261020-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261020T213000
-DTEND;TZID=Europe/London:20261020T214500
-SUMMARY:✅ 🤔 Would You Call? Tens vs check-raise + river jam
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2112642512544260333\nClip slug: wyc-tens\nClip status: render NOT found on box\nNote: Would You Call? Never reveal the result in the question post. Softened timing: answer drops with the clip. Existing text kept (null in manifest). From Mon 12 13:30. | Bumped from 2026-10-20 21:30 on 15 Oct for template video T7\; Poster must reschedule on X. | 16 Oct sync: verified on X.
-TRANSP:TRANSPARENT
-CATEGORIES:would_you_call
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261021-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261021T180000
-DTEND;TZID=Europe/London:20261021T181500
-SUMMARY:✅ 💬 Drama: Polk vs Negreanu: the grudge match that took 25\,000 hands to settle
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2112952050522984504\nClip slug: drama-10\nClip status: render NOT found on box\nPost text (as scheduled on X):\nTwo poker stars who openly disliked each other agreed to settle it at the table. 25\,000 hands later\, one of them was $1.2 million richer.\n\nDoug Polk and Daniel Negreanu had traded insults online for years. Polk had made his name in heads-up poker\, meaning one-on-one. Negreanu is one of the most famous players in the world\, but heads-up was not his speciality.\n\nSo they set terms: 25\,000 hands of one-on-one online poker at $200/$400 blinds\, stakes where pots regularly reached tens of thousands of dollars.\n\nBetting markets made Polk roughly a 4-to-1 favourite. Negreanu had big days\, including one session where he won nearly $400\,000. But over 36 sessions and three months\, Polk pulled ahead and stayed there. In February 2021 he finished up $1\,201\,807.\n\n"He's a great player and obviously the favorite going in\," Negreanu said afterwards. Polk returned the compliment: "If you're not a heads-up pro\, he's going to beat you."\n\nBy the end\, the two had shared a study session and\, in Polk's words\, buried the hatchet.\n\nThe real lesson is in the number of hands. In poker\, a weaker player can win a session\, a day\, even a week. Luck is loud over short stretches. Skill only shows up clearly over thousands of hands. That is why they agreed to 25\,000 hands\, not 250.\n\nThe match settled a feud. It also showed how long you have to watch before you can tell luck from skill.\n\nWhat have you judged too quickly\, before you had seen enough results to really know?\nNote: replies on this post must never state allegations as fact\; attach Clip Lab key-moment clip if ready before slot
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261021-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261021T213000
-DTEND;TZID=Europe/London:20261021T214500
-SUMMARY:✅ 🎬 T6 Wild Wednesday one-outer (music)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2113004900061728996\nClip slug: v6-T6\nClip status: render NOT found on box\nPost text (as scheduled on X):\nBoth players on a diamond draw. One of them has the king.\n\nVegas Viet needs one very specific card\, and he's betting like he knows it's coming.\n\nA flush isn't the nuts on a paired board. Would you have called?\nNote: Ben approved directly in chat 15 Oct 21:30
-TRANSP:TRANSPARENT
-CATEGORIES:clip
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261022-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261022T180000
-DTEND;TZID=Europe/London:20261022T181500
-SUMMARY:✅ 💬 Drama: Mike Postle (approved as written)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2113314443484696611\nClip slug: drama-07\nClip status: render NOT found on box\nPost text (as scheduled on X):\nA poker player won an estimated $250\,000 in livestreamed games at a small California casino. Regulars nicknamed him "God". Then a commentator suggested he might be cheating.\n\nFrom July 2018\, Mike Postle went on a remarkable run in low-stakes games streamed from Stones Gambling Hall near Sacramento. He made strange decisions that kept working: folding strong hands just before they lost\, staying in with weak ones just before they won.\n\nThe stream showed viewers every player's face-down cards\, read by sensors in the table\, on a 30-minute delay.\n\nOn September 21\, 2019\, Postle folded a strong hand against an opponent holding the best possible hand. Commentator Veronica Brill said on air: "It's like he knows."\n\nA week later she posted a video of his hands. "Am I sure that this player is cheating? No\," she wrote. But she believed he might be secretly receiving card information.\n\nOthers studied hours of footage and found it suspicious. Postle denied cheating\, said his winnings were overstated and described his style as deliberately unpredictable. "There aren't words to describe what I do\," he said on a podcast.\n\n88 players sued him and the casino for $30 million. In 2020\, a judge dismissed the claims against Postle because California law generally bars suing to recover gambling losses. It was not a ruling on whether he cheated. Postle then filed a $330 million defamation suit against his accusers\, and dropped it in 2021.\n\nNo court has ever found that he cheated. No one has ever explained how he could have.\n\nThe idea: results alone can raise a question. They cannot answer it.\n\nHow much evidence would you need before publicly accusing someone of cheating?\nNote: HIGH defamation risk: never write that Postle cheated anywhere\, including replies
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261022-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261022T213000
-DTEND;TZID=Europe/London:20261022T214500
-SUMMARY:✅ 💬 Would You Call?: ace high vs turn bet
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2113367286278979978\nClip slug: placeholder-2026-10-22-21:30\nClip status: render NOT found on box\nPost text (as scheduled on X):\nAce high on a paired board\, facing a turn bet. Call or fold?\nNote: placeholder\; clips need Ben approval
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261023-1800@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261023T180000
-DTEND;TZID=Europe/London:20261023T181500
-SUMMARY:✅ 💬 Text: set vs set (no Article link)
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2113676826086162549\nClip slug: coolers-sat3-set-vs-set-nolink\nClip status: render NOT found on box\nPost text (as scheduled on X):\nSet vs set is the cruellest spot in poker.\n\nBoth players flop three of a kind. Both feel locked. Neither will ever fold.\n\nThe smaller set usually needs one card in the whole deck. Ever been on the wrong end of one? 👇
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261023-2130@devonstpoker
-DTSTAMP:20261215T084712Z
-DTSTART;TZID=Europe/London:20261023T213000
-DTEND;TZID=Europe/London:20261023T214500
-SUMMARY:✅ 💬 House rules Q: nit button after winning pot
-DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2113729674912141428\nClip slug: placeholder-2026-10-16-21:30\nClip status: render NOT found on box\nPost text (as scheduled on X):\nnit game rule: win a pot\, toss your button in. love it or hate it\nNote: placeholder\; clips need Ben approval | Bumped from 2026-10-16 21:30 on 15 Oct for template video T12\; Poster must reschedule on X. | 16 Oct sync: verified on X.
-TRANSP:TRANSPARENT
-CATEGORIES:community
-END:VEVENT
-BEGIN:VEVENT
-UID:slot-20261024-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+[... earlier output omitted: 381 lines, 40163 characters dropped from the start ...]
 DTSTART;TZID=Europe/London:20261024T180000
 DTEND;TZID=Europe/London:20261024T181500
 SUMMARY:✅ 💬 Text: in a cooler nobody plays badly (no Article link)
@@ -388,7 +8,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261024-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261024T213000
 DTEND;TZID=Europe/London:20261024T214500
 SUMMARY:✅ 💬 House rules Q: slow-roll in a friendly game
@@ -398,7 +18,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261025-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261025T180000
 DTEND;TZID=Europe/London:20261025T181500
 SUMMARY:✅ 💬 Text: why didn't one of them fold? (no Article link)
@@ -408,7 +28,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261025-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261025T213000
 DTEND;TZID=Europe/London:20261025T214500
 SUMMARY:✅ 🤔 Would You Call? Second pair vs river barrel
@@ -418,7 +38,7 @@ CATEGORIES:would_you_call
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261026-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261026T180000
 DTEND;TZID=Europe/London:20261026T181500
 SUMMARY:✅ 📰 Coolers Article satellite: Kings vs queens (week's Article link)
@@ -428,7 +48,7 @@ CATEGORIES:satellite
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261026-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261026T213000
 DTEND;TZID=Europe/London:20261026T214500
 SUMMARY:✅ 🎬 Tom Dwan just let him hit the nut flush
@@ -438,7 +58,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261027-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261027T180000
 DTEND;TZID=Europe/London:20261027T181500
 SUMMARY:✅ Thread 01: 5 leaks I'd fix first
@@ -448,7 +68,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261027-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261027T213000
 DTEND;TZID=Europe/London:20261027T214500
 SUMMARY:✅ 🎬 Antonius bets $75K into my trip kings. I'm calling... right?
@@ -458,7 +78,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261028-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261028T180000
 DTEND;TZID=Europe/London:20261028T181500
 SUMMARY:✅ 💬 Filler: pocket jacks under the gun
@@ -468,7 +88,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261028-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261028T213000
 DTEND;TZID=Europe/London:20261028T214500
 SUMMARY:✅ 🎬 Rampage was SURE this was a bluff
@@ -478,7 +98,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261029-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261029T180000
 DTEND;TZID=Europe/London:20261029T181500
 SUMMARY:✅ 💬 Filler: straddles make live games better?
@@ -488,7 +108,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261029-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261029T213000
 DTEND;TZID=Europe/London:20261029T214500
 SUMMARY:✅ 💬 Text: sickest cooler ask (no Article link)
@@ -498,7 +118,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261030-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261030T180000
 DTEND;TZID=Europe/London:20261030T181500
 SUMMARY:✅ 💬 Teach line: set mining 15-20x
@@ -508,7 +128,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261030-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261030T213000
 DTEND;TZID=Europe/London:20261030T214500
 SUMMARY:✅ 💬 Drama: Annette Obrestad WSOPE 2007
@@ -518,7 +138,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261031-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261031T180000
 DTEND;TZID=Europe/London:20261031T181500
 SUMMARY:✅ 💬 House rules Q: joke raise binding
@@ -528,7 +148,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261031-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261031T213000
 DTEND;TZID=Europe/London:20261031T214500
 SUMMARY:✅ 💬 Teach line: pot odds
@@ -538,7 +158,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261101-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261101T180000
 DTEND;TZID=Europe/London:20261101T181500
 SUMMARY:✅ 💬 Poker Word of the Day: Hero call
@@ -548,7 +168,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261101-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261101T213000
 DTEND;TZID=Europe/London:20261101T214500
 SUMMARY:✅ 🎬 Bruce Buffer folds the best hand to the Main Event champ
@@ -558,7 +178,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261102-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261102T180000
 DTEND;TZID=Europe/London:20261102T181500
 SUMMARY:✅ 📰 Hero Calls Article satellite: calling station vs hero caller (week's Article link)
@@ -568,7 +188,7 @@ CATEGORIES:satellite
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261102-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261102T213000
 DTEND;TZID=Europe/London:20261102T214500
 SUMMARY:✅ 🎬 Grinder kept saying "two red kings." Alan saw them in the mirror.
@@ -578,7 +198,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261103-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261103T180000
 DTEND;TZID=Europe/London:20261103T181500
 SUMMARY:✅ 🎬 Aces vs kings on a 9-5-3 board. Who wins this?
@@ -588,7 +208,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261103-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261103T213000
 DTEND;TZID=Europe/London:20261103T214500
 SUMMARY:✅ 💬 House rules Q: exposed card mid-hand
@@ -598,7 +218,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261104-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261104T180000
 DTEND;TZID=Europe/London:20261104T181500
 SUMMARY:✅ 💬 Q: top set two-tone\, bet or slow-play
@@ -608,7 +228,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261104-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261104T213000
 DTEND;TZID=Europe/London:20261104T214500
 SUMMARY:✅ 🎬 Phil Hellmuth used his "see a card" with a full house
@@ -618,7 +238,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261105-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261105T180000
 DTEND;TZID=Europe/London:20261105T181500
 SUMMARY:✅ 💬 Teach line: blockers
@@ -628,7 +248,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261105-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261105T213000
 DTEND;TZID=Europe/London:20261105T214500
 SUMMARY:✅ 🎬 Tom Dwan just let him hit the nut flush
@@ -638,7 +258,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261106-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261106T213000
 DTEND;TZID=Europe/London:20261106T214500
 SUMMARY:✅ 🎬 Rampage hits his flush on the river. So does the boxer.
@@ -648,7 +268,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261107-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261107T180000
 DTEND;TZID=Europe/London:20261107T181500
 SUMMARY:💬 The same garbage hand won the World Series twice.
@@ -658,7 +278,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261107-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261107T213000
 DTEND;TZID=Europe/London:20261107T214500
 SUMMARY:✅ 🎬 Aces facing a $75K river bet. Call or fold?
@@ -668,7 +288,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261108-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261108T180000
 DTEND;TZID=Europe/London:20261108T181500
 SUMMARY:💬 Live 1/2\, you open AK to 10 from the hijack. Button 3-bets to 35\, folds back to you. 200 deep\, button has 3-bet once in 4 hours. Call\, 4-bet\, or fold?
@@ -678,7 +298,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261108-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261108T213000
 DTEND;TZID=Europe/London:20261108T214500
 SUMMARY:✅ 🎬 Turned flush\, facing an all-in AND a call. What do you do?
@@ -688,7 +308,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261109-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261109T180000
 DTEND;TZID=Europe/London:20261109T181500
 SUMMARY:💬 An amateur on a $225 satellite won $8.25 million.
@@ -698,7 +318,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261109-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261109T213000
 DTEND;TZID=Europe/London:20261109T214500
 SUMMARY:✅ 🎬 Short: Rampage folds a straight to a $174\,900 river shove (HCL)
@@ -708,7 +328,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261110-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261110T180000
 DTEND;TZID=Europe/London:20261110T181500
 SUMMARY:✅ Community post (TBD)
@@ -718,7 +338,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261110-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261110T213000
 DTEND;TZID=Europe/London:20261110T214500
 SUMMARY:✅ 🎬 Short: Madden folds kings vs Feinstein's turn shove (HSP Live)
@@ -728,7 +348,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261111-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261111T180000
 DTEND;TZID=Europe/London:20261111T181500
 SUMMARY:💬 Be honest. Is limping pocket aces in a loose live game ever the right play\, or is it just ego?
@@ -738,7 +358,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261111-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261111T213000
 DTEND;TZID=Europe/London:20261111T214500
 SUMMARY:✅ 🎬 Short: Texas Mike bluffs $600K with six high vs Kirk Brown's jack high (HSP Live)
@@ -748,7 +368,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261112-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261112T180000
 DTEND;TZID=Europe/London:20261112T181500
 SUMMARY:💬 He was down to about 2\,000 chips at a final table with over 500\,000 in play.
@@ -758,7 +378,7 @@ CATEGORIES:community
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261112-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261112T213000
 DTEND;TZID=Europe/London:20261112T214500
 SUMMARY:✅ 🎬 Short recut 61: He four-bets seven-deuce into pocket aces
@@ -768,7 +388,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261113-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261113T180000
 DTEND;TZID=Europe/London:20261113T181500
 SUMMARY:✅ Thread 03: 5 times folding top pair is free
@@ -778,7 +398,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261113-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261113T213000
 DTEND;TZID=Europe/London:20261113T214500
 SUMMARY:✅ 🎬 He has a flush. Would you fold? 👀
@@ -788,7 +408,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261114-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261114T180000
 DTEND;TZID=Europe/London:20261114T181500
 SUMMARY:✅ 🎬 Short 88 Togi: shoves blind three-way (HCL)
@@ -798,7 +418,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261114-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261114T213000
 DTEND;TZID=Europe/London:20261114T214500
 SUMMARY:✅ 🎬 Short recut 62: Three players all in. He calls with pocket sevens
@@ -808,7 +428,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261115-1500@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261115T150000
 DTEND;TZID=Europe/London:20261115T151500
 SUMMARY:✅ 🎬 Short 87 Togi: bluff vs Peter's pocket nines (HCL)
@@ -818,7 +438,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261115-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261115T180000
 DTEND;TZID=Europe/London:20261115T181500
 SUMMARY:✅ 🎬 Short 90 Togi: two pair river raise (HCL)
@@ -828,7 +448,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261115-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261115T213000
 DTEND;TZID=Europe/London:20261115T214500
 SUMMARY:✅ 🎬 Short 91 Togi: ace-high facing a shove (HCL)
@@ -838,7 +458,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261116-1500@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261116T150000
 DTEND;TZID=Europe/London:20261116T151500
 SUMMARY:✅ 🎬 Short 93: Togi HCL
@@ -848,7 +468,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261116-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261116T180000
 DTEND;TZID=Europe/London:20261116T181500
 SUMMARY:✅ 🎬 Short 89: Togi pair of jacks fold (HCL)
@@ -858,7 +478,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261116-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261116T213000
 DTEND;TZID=Europe/London:20261116T214500
 SUMMARY:✅ 🎬 Short 94: Togi HCL
@@ -868,7 +488,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261117-1500@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261117T150000
 DTEND;TZID=Europe/London:20261117T151500
 SUMMARY:✅ 🎬 Short 86 Togi: ace-seven $78K all in (HCL)
@@ -878,7 +498,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261117-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261117T180000
 DTEND;TZID=Europe/London:20261117T181500
 SUMMARY:✅ Thread 04: 5 beginner myths that still cost buy-ins
@@ -888,7 +508,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261117-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261117T213000
 DTEND;TZID=Europe/London:20261117T214500
 SUMMARY:✅ 🎬 Short 92: Togi HCL
@@ -898,7 +518,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261118-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261118T180000
 DTEND;TZID=Europe/London:20261118T181500
 SUMMARY:✅ 🎬 Short 95: Togi A2 two pair jams flop\, Mikki folds A7 (HCL)
@@ -908,7 +528,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261118-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261118T213000
 DTEND;TZID=Europe/London:20261118T214500
 SUMMARY:✅ 🎬 Pocket sixes vs tens and AQ. $12\,315. Would you call? 👀
@@ -918,7 +538,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261119-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261119T180000
 DTEND;TZID=Europe/London:20261119T181500
 SUMMARY:✅ 🎬 Short 97
@@ -928,7 +548,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261119-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261119T213000
 DTEND;TZID=Europe/London:20261119T214500
 SUMMARY:✅ 🎬 Short recut 64: He shoves two pair into a made flush
@@ -938,7 +558,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261120-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261120T180000
 DTEND;TZID=Europe/London:20261120T181500
 SUMMARY:✅ Thread 05: 5 bankroll rules that would have saved me thousands
@@ -948,7 +568,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261120-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261120T213000
 DTEND;TZID=Europe/London:20261120T214500
 SUMMARY:✅ 🎬 Short 79: Harut T9h runner-runner flush v AI Guy\, $114\,450\, HCL
@@ -958,7 +578,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261121-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261121T180000
 DTEND;TZID=Europe/London:20261121T181500
 SUMMARY:✅ 🎬 Short 100
@@ -968,7 +588,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261121-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261121T213000
 DTEND;TZID=Europe/London:20261121T214500
 SUMMARY:✅ 🎬 Short recut 65: Doc folds pocket aces. Thai is 3% to win
@@ -978,7 +598,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261122-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261122T180000
 DTEND;TZID=Europe/London:20261122T181500
 SUMMARY:✅ 🎬 Short 99
@@ -988,7 +608,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261122-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261122T213000
 DTEND;TZID=Europe/London:20261122T214500
 SUMMARY:✅ 🎬 Short mystery: Keating pot-size river bet vs Palmer (HCL)
@@ -998,7 +618,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261123-1500@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261123T150000
 DTEND;TZID=Europe/London:20261123T151500
 SUMMARY:✅ 🎬 Short 106: Lexo pocket eights one-outer vs Gage kings (Lodge)
@@ -1008,7 +628,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261123-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261123T213000
 DTEND;TZID=Europe/London:20261123T214500
 SUMMARY:✅ 🎬 Short recut 69: Pocket queens against pocket kings
@@ -1018,7 +638,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261124-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261124T213000
 DTEND;TZID=Europe/London:20261124T214500
 SUMMARY:✅ 🎬 Short recut 66: "They say that's a hand to crack aces"
@@ -1028,7 +648,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261125-1500@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261125T150000
 DTEND;TZID=Europe/London:20261125T151500
 SUMMARY:✅ 🎬 Short 103: Arthur boat vs Marc trip kings (Bally Poker Live / Commerce)
@@ -1038,7 +658,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261125-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261125T213000
 DTEND;TZID=Europe/London:20261125T214500
 SUMMARY:✅ 🎬 Short recut 70: He jams top pair into a flopped straight
@@ -1048,7 +668,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261126-1500@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261126T150000
 DTEND;TZID=Europe/London:20261126T151500
 SUMMARY:✅ 🎬 Short 102: Harut ace-queen vs Francisco QJ (HCL)
@@ -1058,7 +678,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261126-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261126T213000
 DTEND;TZID=Europe/London:20261126T214500
 SUMMARY:✅ 🎬 Short recut 67: Ace-high shoves $10\,190 into pocket tens
@@ -1068,7 +688,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261127-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261127T180000
 DTEND;TZID=Europe/London:20261127T181500
 SUMMARY:✅ Thread 07: 5 short-handed 1/2 adjustments
@@ -1078,7 +698,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261127-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261127T213000
 DTEND;TZID=Europe/London:20261127T214500
 SUMMARY:✅ 🎬 $834\,000. Fours are ahead. What hits the river? 👀
@@ -1088,7 +708,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261128-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261128T213000
 DTEND;TZID=Europe/London:20261128T214500
 SUMMARY:✅ 🎬 Short recut 68: Ace-three calls off against ace-king
@@ -1098,7 +718,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261129-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261129T213000
 DTEND;TZID=Europe/London:20261129T214500
 SUMMARY:✅ 🎬 Short: Airball mystery\, bets into top set with 8% on the turn (HCL)
@@ -1108,7 +728,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261130-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261130T213000
 DTEND;TZID=Europe/London:20261130T214500
 SUMMARY:✅ 🎬 Short 81: 81-alexi-last-nine (Texas Card House)
@@ -1118,7 +738,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261201-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261201T180000
 DTEND;TZID=Europe/London:20261201T181500
 SUMMARY:✅ Thread 08: 5 things I wish someone told me before my first live poker session
@@ -1128,7 +748,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261201-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261201T213000
 DTEND;TZID=Europe/London:20261201T214500
 SUMMARY:✅ 🎬 Short recut 72: Set of jacks. $7\,000 overbet on the river
@@ -1138,7 +758,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261202-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261202T213000
 DTEND;TZID=Europe/London:20261202T214500
 SUMMARY:✅ 🎬 Short 84: 84-sashimi-queens-full (HCL)
@@ -1148,7 +768,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261203-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261203T213000
 DTEND;TZID=Europe/London:20261203T214500
 SUMMARY:✅ 🎬 Short 108: Big Mike pocket threes one-outer vs Dr H trip sevens (HCL)
@@ -1158,7 +778,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261204-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261204T180000
 DTEND;TZID=Europe/London:20261204T181500
 SUMMARY:✅ Thread 06: 5 times I'd actually fire a bluff at live 1/2
@@ -1168,7 +788,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261204-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261204T213000
 DTEND;TZID=Europe/London:20261204T214500
 SUMMARY:✅ 🎬 Short 82: 82-optimize-k9-three-outer (Texas Card House)
@@ -1178,7 +798,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261205-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261205T213000
 DTEND;TZID=Europe/London:20261205T214500
 SUMMARY:✅ 🎬 Short recut 71: Pocket kings all in. He gets called by aces
@@ -1188,7 +808,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261206-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261206T213000
 DTEND;TZID=Europe/London:20261206T214500
 SUMMARY:✅ 🎬 Short mystery: Keating check-raises river to $200K (HCL)
@@ -1198,7 +818,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261207-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261207T180000
 DTEND;TZID=Europe/London:20261207T181500
 SUMMARY:✅ 🎬 Short 98
@@ -1208,7 +828,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261207-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261207T213000
 DTEND;TZID=Europe/London:20261207T214500
 SUMMARY:✅ 🎬 Short recut 63: Ace-four suited all in against pocket aces
@@ -1218,7 +838,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261208-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261208T180000
 DTEND;TZID=Europe/London:20261208T181500
 SUMMARY:✅ Thread 09: 5 things I'd do differently at live 1/2
@@ -1228,7 +848,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261208-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261208T213000
 DTEND;TZID=Europe/London:20261208T214500
 SUMMARY:✅ 🎬 Short 83: 83-ryder-nines-full (Texas Card House)
@@ -1238,7 +858,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261209-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261209T213000
 DTEND;TZID=Europe/London:20261209T214500
 SUMMARY:✅ 🎬 Short: Papo MC calls Elamawy's river bluff with ten high (HSP Live)
@@ -1248,7 +868,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261210-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261210T213000
 DTEND;TZID=Europe/London:20261210T214500
 SUMMARY:✅ 🎬 Short 96: Carlos 88 two-outer eights full over Yuki trip aces (TCH)
@@ -1258,7 +878,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261211-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261211T180000
 DTEND;TZID=Europe/London:20261211T181500
 SUMMARY:✅ Thread 10: 5 thin value bets at live 1/2
@@ -1268,7 +888,7 @@ CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261211-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261211T213000
 DTEND;TZID=Europe/London:20261211T214500
 SUMMARY:✅ At live 1/2\, when a passive player suddenly raises the river\, believe them. Folding more than feels comfortable is usually right.
@@ -1278,7 +898,7 @@ CATEGORIES:text
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261212-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261212T213000
 DTEND;TZID=Europe/London:20261212T214500
 SUMMARY:✅ Would you call? Live $1/$2. You have K-Q on a K-7-2 board. A tight player who hasn't bet big all night jams the river for $200 into $60. Call or fold? 👀
@@ -1288,7 +908,7 @@ CATEGORIES:text
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261213-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261213T213000
 DTEND;TZID=Europe/London:20261213T214500
 SUMMARY:✅ 🎬 Short 104 mystery: Jeff the Cash KQ top pair turn shove\, Peter calls (66 hidden) (HCL)
@@ -1298,7 +918,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261214-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261214T213000
 DTEND;TZID=Europe/London:20261214T214500
 SUMMARY:✅ Most live 1/2 losses come from calling down too light\, not from folding too much. Small pots you give up cost a lot less than big ones you pay off.
@@ -1308,27 +928,27 @@ CATEGORIES:text
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261215-1800@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261215T180000
 DTEND;TZID=Europe/London:20261215T181500
-SUMMARY:Thread 11: 5 preflop mistakes I'd stop making at live 1/2
-DESCRIPTION:Status: BOOKED in the plan (X scheduling not verified from box files)\nClip slug: thread-11-preflop-mistakes\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips). Draft ready for Poster (Head of X 11 Dec)\; posts live via tips routine (X cannot schedule threads). Added by calendar refresh 14 Dec from x-growth/threads/log.md.
+SUMMARY:✅ Thread 11: 5 preflop mistakes I'd stop making at live 1/2
+DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2132900540157935844\nClip slug: thread-11-preflop-mistakes\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips). Draft ready for Poster (Head of X 11 Dec)\; posts live via tips routine (X cannot schedule threads). Added by calendar refresh 14 Dec from x-growth/threads/log.md. | Posted live Tue 15 Dec 18:08 UK (hook 18:08\, closer 18:11)\; all 7 parts verified via public X API.
 TRANSP:TRANSPARENT
 CATEGORIES:thread
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261215-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261215T213000
 DTEND;TZID=Europe/London:20261215T214500
-SUMMARY:Would you call? Live $1/$2. You raise pocket jacks\, and the flop comes A-8-3. A regular check-raises you. Call\, fold or reraise? 👀
-DESCRIPTION:Status: SCHEDULED on X (seen in Poker Poster's scheduled queue)\nClip slug: wyc-jj-a83-checkraise\nClip status: render NOT found on box\nPost text (as scheduled on X):\nWould you call? Live $1/$2. You raise pocket jacks\, and the flop comes A-8-3. A regular check-raises you. Call\, fold or reraise? 👀\nNote: Ben approved all five text posts in chat 10 Dec 10:49 UK (Grok Bot gap-fill request). Scheduled on X 10 Dec\, scheduler showed GMT. Swap for a clip only with care near go-live.
+SUMMARY:✅ Would you call? Live $1/$2. You raise pocket jacks\, and the flop comes A-8-3. A regular check-raises you. Call\, fold or reraise? 👀
+DESCRIPTION:Status: POSTED\nPost: https://x.com/DevonStPoker/status/2132951332491264182\nClip slug: wyc-jj-a83-checkraise\nClip status: render NOT found on box\nPost text (as scheduled on X):\nWould you call? Live $1/$2. You raise pocket jacks\, and the flop comes A-8-3. A regular check-raises you. Call\, fold or reraise? 👀\nNote: Ben approved all five text posts in chat 10 Dec 10:49 UK (Grok Bot gap-fill request). Scheduled on X 10 Dec\, scheduler showed GMT. Swap for a clip only with care near go-live. | Posted 21:30 UK Tue 15 Dec (verified via public X API 16 Dec).
 TRANSP:TRANSPARENT
 CATEGORIES:text
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261216-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261216T213000
 DTEND;TZID=Europe/London:20261216T214500
 SUMMARY:Position matters more than your cards at a live table. The same hand plays much easier when you act last.
@@ -1338,7 +958,7 @@ CATEGORIES:text
 END:VEVENT
 BEGIN:VEVENT
 UID:slot-20261217-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261217T213000
 DTEND;TZID=Europe/London:20261217T214500
 SUMMARY:🎬 Short 85: 85-pair-of-fours-river-jam (HCL)
@@ -1347,8 +967,18 @@ TRANSP:TRANSPARENT
 CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
+UID:slot-20261218-1800@devonstpoker
+DTSTAMP:20261216T084322Z
+DTSTART;TZID=Europe/London:20261218T180000
+DTEND;TZID=Europe/London:20261218T181500
+SUMMARY:Thread 12: 5 ways to spot the weakest player at your live 1/2 table
+DESCRIPTION:Status: BOOKED in the plan (X scheduling not verified from box files)\nClip slug: thread-12-spot-weak-player\nClip status: render NOT found on box\nNote: Standing Ben OK 4 Nov (Tue/Fri tips). Draft ready for Poster (Head of X 15 Dec)\; posts live via tips routine (X cannot schedule threads). Added by calendar refresh 16 Dec from x-growth/threads/log.md.
+TRANSP:TRANSPARENT
+CATEGORIES:thread
+END:VEVENT
+BEGIN:VEVENT
 UID:slot-20261218-2130@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261218T213000
 DTEND;TZID=Europe/London:20261218T214500
 SUMMARY:🎬 Short 109: Crypto Max queen-high flush fold vs Anastasia (Lodge)
@@ -1358,7 +988,7 @@ CATEGORIES:clip
 END:VEVENT
 BEGIN:VEVENT
 UID:routine-0805-daily@devonstpoker
-DTSTAMP:20261215T084712Z
+DTSTAMP:20261216T084322Z
 DTSTART;TZID=Europe/London:20261008T080500
 DTEND;TZID=Europe/London:20261008T082000
 SUMMARY:⏰ 08:05 queue routine (devonstpoker-3-day-schedule)
